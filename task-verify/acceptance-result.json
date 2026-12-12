@@ -1,0 +1,925 @@
+{
+  "uid": "reczz28k34hk0NY7",
+  "finishedAt": "2026-12-12T03:06:35.234Z",
+  "passed": true,
+  "targetPassed": true,
+  "gates": [
+    {
+      "name": "child whole-functional exits cleanly under 220MB heap cap",
+      "pass": true,
+      "detail": "status=0 signal=- wall=921ms",
+      "severity": "hard"
+    },
+    {
+      "name": "metrics whole-functional match exact fixture counts",
+      "pass": true,
+      "detail": "all counts and hashes match",
+      "severity": "hard"
+    },
+    {
+      "name": "child chunk64-functional exits cleanly under 220MB heap cap",
+      "pass": true,
+      "detail": "status=0 signal=- wall=827ms",
+      "severity": "hard"
+    },
+    {
+      "name": "metrics chunk64-functional match exact fixture counts",
+      "pass": true,
+      "detail": "all counts and hashes match",
+      "severity": "hard"
+    },
+    {
+      "name": "child whole-time-1 exits cleanly under 220MB heap cap",
+      "pass": true,
+      "detail": "status=0 signal=- wall=596ms",
+      "severity": "hard"
+    },
+    {
+      "name": "metrics whole-time-1 match exact fixture counts",
+      "pass": true,
+      "detail": "all counts and hashes match",
+      "severity": "hard"
+    },
+    {
+      "name": "child chunk64-time-1 exits cleanly under 220MB heap cap",
+      "pass": true,
+      "detail": "status=0 signal=- wall=604ms",
+      "severity": "hard"
+    },
+    {
+      "name": "metrics chunk64-time-1 match exact fixture counts",
+      "pass": true,
+      "detail": "all counts and hashes match",
+      "severity": "hard"
+    },
+    {
+      "name": "child whole-time-2 exits cleanly under 220MB heap cap",
+      "pass": true,
+      "detail": "status=0 signal=- wall=661ms",
+      "severity": "hard"
+    },
+    {
+      "name": "metrics whole-time-2 match exact fixture counts",
+      "pass": true,
+      "detail": "all counts and hashes match",
+      "severity": "hard"
+    },
+    {
+      "name": "child chunk64-time-2 exits cleanly under 220MB heap cap",
+      "pass": true,
+      "detail": "status=0 signal=- wall=630ms",
+      "severity": "hard"
+    },
+    {
+      "name": "metrics chunk64-time-2 match exact fixture counts",
+      "pass": true,
+      "detail": "all counts and hashes match",
+      "severity": "hard"
+    },
+    {
+      "name": "child whole-time-3 exits cleanly under 220MB heap cap",
+      "pass": true,
+      "detail": "status=0 signal=- wall=616ms",
+      "severity": "hard"
+    },
+    {
+      "name": "metrics whole-time-3 match exact fixture counts",
+      "pass": true,
+      "detail": "all counts and hashes match",
+      "severity": "hard"
+    },
+    {
+      "name": "child chunk64-time-3 exits cleanly under 220MB heap cap",
+      "pass": true,
+      "detail": "status=0 signal=- wall=592ms",
+      "severity": "hard"
+    },
+    {
+      "name": "metrics chunk64-time-3 match exact fixture counts",
+      "pass": true,
+      "detail": "all counts and hashes match",
+      "severity": "hard"
+    },
+    {
+      "name": "whole-file output has 180,000 namespace-qualified rows",
+      "pass": true,
+      "detail": "{\"lines\":180000,\"alpha\":60000,\"alphaValueBad\":0,\"alphaRoundTripBad\":0,\"betaBad\":0,\"gammaBad\":0,\"unexpectedKeys\":0}",
+      "severity": "hard"
+    },
+    {
+      "name": "64KiB chunk output matches whole-file decoded values",
+      "pass": true,
+      "detail": "{\"lines\":180000,\"alpha\":60000,\"alphaValueBad\":0,\"alphaRoundTripBad\":0,\"betaBad\":0,\"gammaBad\":0,\"unexpectedKeys\":0}",
+      "severity": "hard"
+    },
+    {
+      "name": "60,000 alpha records use URI grouping with 30,000 default and 30,000 prefixed spellings",
+      "pass": true,
+      "detail": "whole={\"\":30000,\"a\":30000} chunk={\"\":30000,\"a\":30000}",
+      "severity": "hard"
+    },
+    {
+      "name": "all 60,000 entity records round-trip to the exact source entity bytes",
+      "pass": true,
+      "detail": "wholeBad=0 chunkBad=0",
+      "severity": "hard"
+    },
+    {
+      "name": "1,200 unbound v: nodes are written to an explicit report, zero silent drops",
+      "pass": true,
+      "detail": "whole={\"count\":1200,\"badIds\":0,\"badShape\":0} chunk={\"count\":1200,\"badIds\":0,\"badShape\":0}",
+      "severity": "hard"
+    },
+    {
+      "name": "Whole-file and 64KiB JSONL outputs are byte-identical",
+      "pass": true,
+      "detail": "unique row hashes=1",
+      "severity": "hard"
+    },
+    {
+      "name": "Whole-file and 64KiB unbound outputs are byte-identical",
+      "pass": true,
+      "detail": "unique unbound hashes=1",
+      "severity": "hard"
+    },
+    {
+      "name": "canonical report signatures agree across runs and chunk sizes",
+      "pass": true,
+      "detail": "8ede5950ef977074043d4bdec302c6e3ae83b88407934c380e760c536e982197",
+      "severity": "hard"
+    },
+    {
+      "name": "whole-file median <= 600ms target",
+      "pass": true,
+      "detail": "median=566.5 samples=550.9,607.2,566.5",
+      "severity": "target"
+    },
+    {
+      "name": "64KiB chunks median <= 600ms target",
+      "pass": true,
+      "detail": "median=559.8 samples=559.8,577.7,548.1",
+      "severity": "target"
+    },
+    {
+      "name": "whole-file median <= 750ms hard limit",
+      "pass": true,
+      "detail": "median=566.5",
+      "severity": "hard"
+    },
+    {
+      "name": "64KiB chunks median <= 750ms hard limit",
+      "pass": true,
+      "detail": "median=559.8",
+      "severity": "hard"
+    },
+    {
+      "name": "peak RSS <= 180MB target",
+      "pass": true,
+      "detail": "maxVmHWM=87.0MB currentMax=86.4MB",
+      "severity": "target"
+    },
+    {
+      "name": "peak RSS < 256MB machine cap",
+      "pass": true,
+      "detail": "maxVmHWM=87.0MB",
+      "severity": "hard"
+    }
+  ],
+  "evidence": {
+    "samples": [
+      {
+        "tag": "whole-functional",
+        "mode": "whole",
+        "chunkBytes": 0,
+        "kind": "functional",
+        "status": 0,
+        "signal": null,
+        "stderr": "",
+        "wallMs": 921,
+        "metrics": {
+          "mode": "whole",
+          "parseMs": 847.046,
+          "elementCount": 364202,
+          "rowsWritten": 180000,
+          "columns": [
+            {
+              "uri": "urn:report:alpha",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "": 30000,
+                "a": 30000
+              }
+            },
+            {
+              "uri": "urn:report:beta",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "b": 60000
+              }
+            },
+            {
+              "uri": "urn:report:gamma",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "c": 60000
+              }
+            }
+          ],
+          "cdata": {
+            "sections": 3000,
+            "events": 3000,
+            "chars": 47444,
+            "sha256": "1a10f8faea416e64c2ec7fcdfcfea6f5415e51b188311e2717f336d94cc926ca"
+          },
+          "unbound": {
+            "errors": 1200,
+            "rows": 1200,
+            "otherErrors": 0
+          },
+          "diagnosticsCount": 1200,
+          "diagnostics": [
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\""
+          ],
+          "signatureSha256": "8ede5950ef977074043d4bdec302c6e3ae83b88407934c380e760c536e982197",
+          "rssMb": 82.78,
+          "heapUsedMb": 16.44,
+          "peakRssMb": 83.25,
+          "input": "/tmp/sax-report-reczz28k34hk0NY7/report.xml",
+          "inputChars": 12231860,
+          "inputBytes": 12231860,
+          "rowsOut": "/tmp/sax-report-reczz28k34hk0NY7/acceptance/rows-whole-functional.jsonl",
+          "unboundOut": "/tmp/sax-report-reczz28k34hk0NY7/acceptance/unbound-whole-functional.jsonl"
+        },
+        "rowsOut": "/tmp/sax-report-reczz28k34hk0NY7/acceptance/rows-whole-functional.jsonl",
+        "unboundOut": "/tmp/sax-report-reczz28k34hk0NY7/acceptance/unbound-whole-functional.jsonl"
+      },
+      {
+        "tag": "chunk64-functional",
+        "mode": "chunk64",
+        "chunkBytes": 65536,
+        "kind": "functional",
+        "status": 0,
+        "signal": null,
+        "stderr": "",
+        "wallMs": 827,
+        "metrics": {
+          "mode": "chunk-65536",
+          "parseMs": 784.637,
+          "elementCount": 364202,
+          "rowsWritten": 180000,
+          "columns": [
+            {
+              "uri": "urn:report:alpha",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "": 30000,
+                "a": 30000
+              }
+            },
+            {
+              "uri": "urn:report:beta",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "b": 60000
+              }
+            },
+            {
+              "uri": "urn:report:gamma",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "c": 60000
+              }
+            }
+          ],
+          "cdata": {
+            "sections": 3000,
+            "events": 3000,
+            "chars": 47444,
+            "sha256": "1a10f8faea416e64c2ec7fcdfcfea6f5415e51b188311e2717f336d94cc926ca"
+          },
+          "unbound": {
+            "errors": 1200,
+            "rows": 1200,
+            "otherErrors": 0
+          },
+          "diagnosticsCount": 1200,
+          "diagnostics": [
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\""
+          ],
+          "signatureSha256": "8ede5950ef977074043d4bdec302c6e3ae83b88407934c380e760c536e982197",
+          "rssMb": 83.4,
+          "heapUsedMb": 16.43,
+          "peakRssMb": 84.17,
+          "input": "/tmp/sax-report-reczz28k34hk0NY7/report.xml",
+          "inputChars": 12231860,
+          "inputBytes": 12231860,
+          "rowsOut": "/tmp/sax-report-reczz28k34hk0NY7/acceptance/rows-chunk64-functional.jsonl",
+          "unboundOut": "/tmp/sax-report-reczz28k34hk0NY7/acceptance/unbound-chunk64-functional.jsonl"
+        },
+        "rowsOut": "/tmp/sax-report-reczz28k34hk0NY7/acceptance/rows-chunk64-functional.jsonl",
+        "unboundOut": "/tmp/sax-report-reczz28k34hk0NY7/acceptance/unbound-chunk64-functional.jsonl"
+      },
+      {
+        "tag": "whole-time-1",
+        "mode": "whole",
+        "chunkBytes": 0,
+        "kind": "timing",
+        "status": 0,
+        "signal": null,
+        "stderr": "",
+        "wallMs": 596,
+        "metrics": {
+          "mode": "whole",
+          "parseMs": 550.867,
+          "elementCount": 364202,
+          "rowsWritten": 180000,
+          "columns": [
+            {
+              "uri": "urn:report:alpha",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "": 30000,
+                "a": 30000
+              }
+            },
+            {
+              "uri": "urn:report:beta",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "b": 60000
+              }
+            },
+            {
+              "uri": "urn:report:gamma",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "c": 60000
+              }
+            }
+          ],
+          "cdata": {
+            "sections": 3000,
+            "events": 3000,
+            "chars": 47444,
+            "sha256": "1a10f8faea416e64c2ec7fcdfcfea6f5415e51b188311e2717f336d94cc926ca"
+          },
+          "unbound": {
+            "errors": 1200,
+            "rows": 1200,
+            "otherErrors": 0
+          },
+          "diagnosticsCount": 1200,
+          "diagnostics": [
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\""
+          ],
+          "signatureSha256": "8ede5950ef977074043d4bdec302c6e3ae83b88407934c380e760c536e982197",
+          "rssMb": 86.18,
+          "heapUsedMb": 16.41,
+          "peakRssMb": 87.02,
+          "input": "/tmp/sax-report-reczz28k34hk0NY7/report.xml",
+          "inputChars": 12231860,
+          "inputBytes": 12231860,
+          "rowsOut": null,
+          "unboundOut": null
+        },
+        "rowsOut": null,
+        "unboundOut": null
+      },
+      {
+        "tag": "chunk64-time-1",
+        "mode": "chunk64",
+        "chunkBytes": 65536,
+        "kind": "timing",
+        "status": 0,
+        "signal": null,
+        "stderr": "",
+        "wallMs": 604,
+        "metrics": {
+          "mode": "chunk-65536",
+          "parseMs": 559.753,
+          "elementCount": 364202,
+          "rowsWritten": 180000,
+          "columns": [
+            {
+              "uri": "urn:report:alpha",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "": 30000,
+                "a": 30000
+              }
+            },
+            {
+              "uri": "urn:report:beta",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "b": 60000
+              }
+            },
+            {
+              "uri": "urn:report:gamma",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "c": 60000
+              }
+            }
+          ],
+          "cdata": {
+            "sections": 3000,
+            "events": 3000,
+            "chars": 47444,
+            "sha256": "1a10f8faea416e64c2ec7fcdfcfea6f5415e51b188311e2717f336d94cc926ca"
+          },
+          "unbound": {
+            "errors": 1200,
+            "rows": 1200,
+            "otherErrors": 0
+          },
+          "diagnosticsCount": 1200,
+          "diagnostics": [
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\""
+          ],
+          "signatureSha256": "8ede5950ef977074043d4bdec302c6e3ae83b88407934c380e760c536e982197",
+          "rssMb": 86.4,
+          "heapUsedMb": 16.42,
+          "peakRssMb": 86.91,
+          "input": "/tmp/sax-report-reczz28k34hk0NY7/report.xml",
+          "inputChars": 12231860,
+          "inputBytes": 12231860,
+          "rowsOut": null,
+          "unboundOut": null
+        },
+        "rowsOut": null,
+        "unboundOut": null
+      },
+      {
+        "tag": "whole-time-2",
+        "mode": "whole",
+        "chunkBytes": 0,
+        "kind": "timing",
+        "status": 0,
+        "signal": null,
+        "stderr": "",
+        "wallMs": 661,
+        "metrics": {
+          "mode": "whole",
+          "parseMs": 607.166,
+          "elementCount": 364202,
+          "rowsWritten": 180000,
+          "columns": [
+            {
+              "uri": "urn:report:alpha",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "": 30000,
+                "a": 30000
+              }
+            },
+            {
+              "uri": "urn:report:beta",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "b": 60000
+              }
+            },
+            {
+              "uri": "urn:report:gamma",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "c": 60000
+              }
+            }
+          ],
+          "cdata": {
+            "sections": 3000,
+            "events": 3000,
+            "chars": 47444,
+            "sha256": "1a10f8faea416e64c2ec7fcdfcfea6f5415e51b188311e2717f336d94cc926ca"
+          },
+          "unbound": {
+            "errors": 1200,
+            "rows": 1200,
+            "otherErrors": 0
+          },
+          "diagnosticsCount": 1200,
+          "diagnostics": [
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\""
+          ],
+          "signatureSha256": "8ede5950ef977074043d4bdec302c6e3ae83b88407934c380e760c536e982197",
+          "rssMb": 84.15,
+          "heapUsedMb": 16.4,
+          "peakRssMb": 85.21,
+          "input": "/tmp/sax-report-reczz28k34hk0NY7/report.xml",
+          "inputChars": 12231860,
+          "inputBytes": 12231860,
+          "rowsOut": null,
+          "unboundOut": null
+        },
+        "rowsOut": null,
+        "unboundOut": null
+      },
+      {
+        "tag": "chunk64-time-2",
+        "mode": "chunk64",
+        "chunkBytes": 65536,
+        "kind": "timing",
+        "status": 0,
+        "signal": null,
+        "stderr": "",
+        "wallMs": 630,
+        "metrics": {
+          "mode": "chunk-65536",
+          "parseMs": 577.748,
+          "elementCount": 364202,
+          "rowsWritten": 180000,
+          "columns": [
+            {
+              "uri": "urn:report:alpha",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "": 30000,
+                "a": 30000
+              }
+            },
+            {
+              "uri": "urn:report:beta",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "b": 60000
+              }
+            },
+            {
+              "uri": "urn:report:gamma",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "c": 60000
+              }
+            }
+          ],
+          "cdata": {
+            "sections": 3000,
+            "events": 3000,
+            "chars": 47444,
+            "sha256": "1a10f8faea416e64c2ec7fcdfcfea6f5415e51b188311e2717f336d94cc926ca"
+          },
+          "unbound": {
+            "errors": 1200,
+            "rows": 1200,
+            "otherErrors": 0
+          },
+          "diagnosticsCount": 1200,
+          "diagnostics": [
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\""
+          ],
+          "signatureSha256": "8ede5950ef977074043d4bdec302c6e3ae83b88407934c380e760c536e982197",
+          "rssMb": 84.9,
+          "heapUsedMb": 16.43,
+          "peakRssMb": 85.75,
+          "input": "/tmp/sax-report-reczz28k34hk0NY7/report.xml",
+          "inputChars": 12231860,
+          "inputBytes": 12231860,
+          "rowsOut": null,
+          "unboundOut": null
+        },
+        "rowsOut": null,
+        "unboundOut": null
+      },
+      {
+        "tag": "whole-time-3",
+        "mode": "whole",
+        "chunkBytes": 0,
+        "kind": "timing",
+        "status": 0,
+        "signal": null,
+        "stderr": "",
+        "wallMs": 616,
+        "metrics": {
+          "mode": "whole",
+          "parseMs": 566.461,
+          "elementCount": 364202,
+          "rowsWritten": 180000,
+          "columns": [
+            {
+              "uri": "urn:report:alpha",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "": 30000,
+                "a": 30000
+              }
+            },
+            {
+              "uri": "urn:report:beta",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "b": 60000
+              }
+            },
+            {
+              "uri": "urn:report:gamma",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "c": 60000
+              }
+            }
+          ],
+          "cdata": {
+            "sections": 3000,
+            "events": 3000,
+            "chars": 47444,
+            "sha256": "1a10f8faea416e64c2ec7fcdfcfea6f5415e51b188311e2717f336d94cc926ca"
+          },
+          "unbound": {
+            "errors": 1200,
+            "rows": 1200,
+            "otherErrors": 0
+          },
+          "diagnosticsCount": 1200,
+          "diagnostics": [
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\""
+          ],
+          "signatureSha256": "8ede5950ef977074043d4bdec302c6e3ae83b88407934c380e760c536e982197",
+          "rssMb": 84.53,
+          "heapUsedMb": 16.4,
+          "peakRssMb": 85.1,
+          "input": "/tmp/sax-report-reczz28k34hk0NY7/report.xml",
+          "inputChars": 12231860,
+          "inputBytes": 12231860,
+          "rowsOut": null,
+          "unboundOut": null
+        },
+        "rowsOut": null,
+        "unboundOut": null
+      },
+      {
+        "tag": "chunk64-time-3",
+        "mode": "chunk64",
+        "chunkBytes": 65536,
+        "kind": "timing",
+        "status": 0,
+        "signal": null,
+        "stderr": "",
+        "wallMs": 592,
+        "metrics": {
+          "mode": "chunk-65536",
+          "parseMs": 548.094,
+          "elementCount": 364202,
+          "rowsWritten": 180000,
+          "columns": [
+            {
+              "uri": "urn:report:alpha",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "": 30000,
+                "a": 30000
+              }
+            },
+            {
+              "uri": "urn:report:beta",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "b": 60000
+              }
+            },
+            {
+              "uri": "urn:report:gamma",
+              "local": "t",
+              "count": 60000,
+              "prefixes": {
+                "c": 60000
+              }
+            }
+          ],
+          "cdata": {
+            "sections": 3000,
+            "events": 3000,
+            "chars": 47444,
+            "sha256": "1a10f8faea416e64c2ec7fcdfcfea6f5415e51b188311e2717f336d94cc926ca"
+          },
+          "unbound": {
+            "errors": 1200,
+            "rows": 1200,
+            "otherErrors": 0
+          },
+          "diagnosticsCount": 1200,
+          "diagnostics": [
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\"",
+            "Unbound namespace prefix: \"v:alert\""
+          ],
+          "signatureSha256": "8ede5950ef977074043d4bdec302c6e3ae83b88407934c380e760c536e982197",
+          "rssMb": 84.4,
+          "heapUsedMb": 16.41,
+          "peakRssMb": 85.31,
+          "input": "/tmp/sax-report-reczz28k34hk0NY7/report.xml",
+          "inputChars": 12231860,
+          "inputBytes": 12231860,
+          "rowsOut": null,
+          "unboundOut": null
+        },
+        "rowsOut": null,
+        "unboundOut": null
+      }
+    ],
+    "outputHashes": {
+      "whole-functional": {
+        "rows": "27ce93f1a77fb308c6f5f8fc5713712f484ae2203dca148a805c829753365491",
+        "unbound": "b273b10da9c9d1331494f1c07e5da40b4ddc6fe86640c16a9d7979feff7ae1bb"
+      },
+      "chunk64-functional": {
+        "rows": "27ce93f1a77fb308c6f5f8fc5713712f484ae2203dca148a805c829753365491",
+        "unbound": "b273b10da9c9d1331494f1c07e5da40b4ddc6fe86640c16a9d7979feff7ae1bb"
+      }
+    },
+    "timing": {
+      "wholeMs": [
+        550.867,
+        607.166,
+        566.461
+      ],
+      "chunk64Ms": [
+        559.753,
+        577.748,
+        548.094
+      ],
+      "wholeMedianMs": 566.461,
+      "chunk64MedianMs": 559.753
+    },
+    "memory": {
+      "peakRssMb": 87.02,
+      "currentRssMaxMb": 86.4,
+      "heapCapMb": 220
+    }
+  }
+}
